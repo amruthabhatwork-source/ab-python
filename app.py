@@ -28,3 +28,4 @@ def connect_to_db():
 
 if __name__ == "__main__":
     print(get_user("alice"))
+    print(get_user())
