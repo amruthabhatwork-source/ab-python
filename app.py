@@ -5,6 +5,10 @@ import sqlite3
 API_KEY = "sample-api-key-not-real-0000000000"
 DB_PASSWORD = "SuperSecret123!"
 
+import pickle
+
+def load_session(data):
+    return pickle.loads(data)  # insecure deserialization
 
 def get_user(username):
     conn = sqlite3.connect("app.db")
